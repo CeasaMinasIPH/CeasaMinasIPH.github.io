@@ -3,14 +3,14 @@
   "fonte": "IPH CeasaMinas-UFV — CeasaMinas e Departamento de Economia da UFV",
   "url": "https://www.ceasaminas.com.br/indiceufvgeral.asp",
   "base": "dezembro de 2024 = 100",
-  "gerado_em": "2026-11-24",
+  "gerado_em": "2026-12-02",
   "periodo_mensal": [
    "2025-06",
    "2026-10"
   ],
   "periodo_semanal": [
    "2025-07-16",
-   "2026-11-18"
+   "2026-11-25"
   ],
   "n_produtos": 58,
   "series_indice_rotulo": {
@@ -1261,6 +1261,20 @@
    "Frutas_importadas": 6.87,
    "Hortalicas_fruto": 23.13,
    "Hortalicas_raiz_bulbo_tuberculo_rizoma": -7.95
+  },
+  {
+   "fim": "2026-11-25",
+   "periodo": "19/11 a 25/11",
+   "origem": "informe",
+   "IPH": -4.58,
+   "Frutas": -0.42,
+   "Hortalicas": -7.58,
+   "Ovos": 0.18,
+   "Frutas_brasileiras": -0.63,
+   "Hortalicas_folha_flor_haste": 0.82,
+   "Frutas_importadas": 5.12,
+   "Hortalicas_fruto": -27.5,
+   "Hortalicas_raiz_bulbo_tuberculo_rizoma": 6.39
   }
  ],
  "decomposicao": {

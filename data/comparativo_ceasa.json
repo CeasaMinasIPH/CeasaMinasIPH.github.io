@@ -11,7 +11,7 @@
    "Barbacena"
   ],
   "referencia": "Grande BH",
-  "gerado_em": "2026-11-24",
+  "gerado_em": "2026-12-02",
   "nota": "A fonte só publica a cotação mais recente de cada unidade — a série histórica é acumulada semana a semana por este script. As datas de cotação diferem entre unidades (ver datas_cotacao de cada snapshot)."
  },
  "historico": [
@@ -4847,6 +4847,446 @@
     },
     "VAGEM": {
      "Grande BH": 3.84,
+     "Uberlândia": 10.71,
+     "Juiz de Fora": 6.15,
+     "Gov. Valadares": 6.15,
+     "Caratinga": 4.61,
+     "Barbacena": 5.38
+    }
+   }
+  },
+  {
+   "semana": "2026-W49",
+   "semana_ref": "2026-11-30",
+   "coletado_em": "2026-12-02",
+   "datas_cotacao": {
+    "Grande BH": "2026-11-30",
+    "Barbacena": "2026-11-20",
+    "Gov. Valadares": "2026-11-17",
+    "Juiz de Fora": "2026-11-23",
+    "Caratinga": "2026-11-19",
+    "Uberlândia": "2026-11-19"
+   },
+   "unidade_medida": {
+    "ABACATE": "KG",
+    "ABO. ITALIANA": "KG",
+    "ABO. MENINA": "KG",
+    "ABO. MOGANGA": "KG",
+    "ABACAXI": "DZ",
+    "ALFACE": "DZ",
+    "ALHO BRASILEIRO": "KG",
+    "BANANA-NANICA": "KG",
+    "BANANA-PRATA": "KG",
+    "BATATA": "KG",
+    "BATATA-DOCE": "KG",
+    "BERINJELA": "KG",
+    "BETERRABA": "KG",
+    "CEBOLA": "KG",
+    "CENOURA": "KG",
+    "CHUCHU": "KG",
+    "COCO VERDE": "UN",
+    "COUVE": "DZ",
+    "COUVE-FLOR": "06 UNID.",
+    "ESPINAFRE": "DZ",
+    "GOIABA": "KG",
+    "INHAME": "KG",
+    "JILO": "KG",
+    "LARANJA": "KG",
+    "LIMAO": "KG",
+    "MACA": "KG",
+    "MAMAO-FORMOSA": "KG",
+    "MAMAO-HAVAI": "KG",
+    "MANDIOCA": "KG",
+    "MANDIOQUINHA": "KG",
+    "MANGA": "KG",
+    "MARACUJA": "KG",
+    "MELANCIA": "KG",
+    "MELAO": "KG",
+    "MILHO-VERDE": "KG",
+    "MORANGA": "KG",
+    "MORANGO": "KG",
+    "OVOS": "30 DZ",
+    "PEPINO": "KG",
+    "PERA": "KG",
+    "PIMENTAO": "KG",
+    "QUIABO": "KG",
+    "REPOLHO": "KG",
+    "TANGERINA": "KG",
+    "TOMATE": "KG",
+    "UVA": "KG",
+    "VAGEM": "KG"
+   },
+   "precos": {
+    "ABACATE": {
+     "Grande BH": 6.11,
+     "Uberlândia": 4.54,
+     "Juiz de Fora": 5.35,
+     "Gov. Valadares": 2.27,
+     "Caratinga": 3.5,
+     "Barbacena": 3.0
+    },
+    "ABO. ITALIANA": {
+     "Grande BH": 3.33,
+     "Uberlândia": 4.44,
+     "Juiz de Fora": 1.67,
+     "Gov. Valadares": 4.54,
+     "Caratinga": null,
+     "Barbacena": 1.67
+    },
+    "ABO. MENINA": {
+     "Grande BH": 4.44,
+     "Uberlândia": 5.45,
+     "Juiz de Fora": 3.33,
+     "Gov. Valadares": 2.72,
+     "Caratinga": 5.0,
+     "Barbacena": 3.89
+    },
+    "ABO. MOGANGA": {
+     "Grande BH": 3.33,
+     "Uberlândia": null,
+     "Juiz de Fora": null,
+     "Gov. Valadares": null,
+     "Caratinga": null,
+     "Barbacena": 5.33
+    },
+    "ABACAXI": {
+     "Grande BH": 65.0,
+     "Uberlândia": 84.0,
+     "Juiz de Fora": 70.0,
+     "Gov. Valadares": 90.0,
+     "Caratinga": 80.0,
+     "Barbacena": 84.0
+    },
+    "ALFACE": {
+     "Grande BH": 35.0,
+     "Uberlândia": 48.0,
+     "Juiz de Fora": 20.0,
+     "Gov. Valadares": null,
+     "Caratinga": 18.0,
+     "Barbacena": 13.33
+    },
+    "ALHO BRASILEIRO": {
+     "Grande BH": 18.0,
+     "Uberlândia": 18.0,
+     "Juiz de Fora": 15.0,
+     "Gov. Valadares": 20.0,
+     "Caratinga": 12.0,
+     "Barbacena": 14.0
+    },
+    "BANANA-NANICA": {
+     "Grande BH": 2.5,
+     "Uberlândia": 2.5,
+     "Juiz de Fora": 2.22,
+     "Gov. Valadares": 1.82,
+     "Caratinga": 3.0,
+     "Barbacena": 2.22
+    },
+    "BANANA-PRATA": {
+     "Grande BH": 4.75,
+     "Uberlândia": 3.13,
+     "Juiz de Fora": 3.33,
+     "Gov. Valadares": 3.63,
+     "Caratinga": 4.0,
+     "Barbacena": 3.33
+    },
+    "BATATA": {
+     "Grande BH": 6.4,
+     "Uberlândia": 6.0,
+     "Juiz de Fora": 4.8,
+     "Gov. Valadares": 4.4,
+     "Caratinga": 4.8,
+     "Barbacena": 3.6
+    },
+    "BATATA-DOCE": {
+     "Grande BH": 3.5,
+     "Uberlândia": 3.33,
+     "Juiz de Fora": 2.95,
+     "Gov. Valadares": 3.86,
+     "Caratinga": 3.18,
+     "Barbacena": 2.5
+    },
+    "BERINJELA": {
+     "Grande BH": 2.5,
+     "Uberlândia": 1.92,
+     "Juiz de Fora": 2.5,
+     "Gov. Valadares": 3.33,
+     "Caratinga": 2.92,
+     "Barbacena": 2.92
+    },
+    "BETERRABA": {
+     "Grande BH": 4.73,
+     "Uberlândia": 6.0,
+     "Juiz de Fora": 4.54,
+     "Gov. Valadares": 5.68,
+     "Caratinga": 5.45,
+     "Barbacena": 4.9
+    },
+    "CEBOLA": {
+     "Grande BH": 9.0,
+     "Uberlândia": 3.0,
+     "Juiz de Fora": 8.5,
+     "Gov. Valadares": 9.0,
+     "Caratinga": 3.8,
+     "Barbacena": 7.5
+    },
+    "CENOURA": {
+     "Grande BH": 3.0,
+     "Uberlândia": 2.5,
+     "Juiz de Fora": 2.27,
+     "Gov. Valadares": 2.95,
+     "Caratinga": 2.04,
+     "Barbacena": 2.72
+    },
+    "CHUCHU": {
+     "Grande BH": 0.63,
+     "Uberlândia": 2.27,
+     "Juiz de Fora": 15.89,
+     "Gov. Valadares": 3.18,
+     "Caratinga": 2.04,
+     "Barbacena": 22.7
+    },
+    "COCO VERDE": {
+     "Grande BH": 2.8,
+     "Uberlândia": 4.0,
+     "Juiz de Fora": 4.0,
+     "Gov. Valadares": null,
+     "Caratinga": 3.0,
+     "Barbacena": 3.33
+    },
+    "COUVE": {
+     "Grande BH": 25.0,
+     "Uberlândia": 48.0,
+     "Juiz de Fora": 20.0,
+     "Gov. Valadares": null,
+     "Caratinga": 18.0,
+     "Barbacena": 15.0
+    },
+    "COUVE-FLOR": {
+     "Grande BH": 35.0,
+     "Uberlândia": 60.0,
+     "Juiz de Fora": 30.0,
+     "Gov. Valadares": null,
+     "Caratinga": 100.0,
+     "Barbacena": 22.5
+    },
+    "ESPINAFRE": {
+     "Grande BH": 45.0,
+     "Uberlândia": 40.0,
+     "Juiz de Fora": 20.0,
+     "Gov. Valadares": null,
+     "Caratinga": 18.0,
+     "Barbacena": 25.0
+    },
+    "GOIABA": {
+     "Grande BH": 7.5,
+     "Uberlândia": 20.5,
+     "Juiz de Fora": 10.0,
+     "Gov. Valadares": 4.0,
+     "Caratinga": 0.4,
+     "Barbacena": 3.6
+    },
+    "INHAME": {
+     "Grande BH": 5.78,
+     "Uberlândia": 7.07,
+     "Juiz de Fora": 7.0,
+     "Gov. Valadares": 3.18,
+     "Caratinga": 5.9,
+     "Barbacena": 5.9
+    },
+    "JILO": {
+     "Grande BH": 4.33,
+     "Uberlândia": 2.94,
+     "Juiz de Fora": 6.25,
+     "Gov. Valadares": 2.5,
+     "Caratinga": 3.13,
+     "Barbacena": 4.38
+    },
+    "LARANJA": {
+     "Grande BH": 2.25,
+     "Uberlândia": 2.66,
+     "Juiz de Fora": 2.5,
+     "Gov. Valadares": 3.25,
+     "Caratinga": 0.18,
+     "Barbacena": 2.04
+    },
+    "LIMAO": {
+     "Grande BH": 4.5,
+     "Uberlândia": 4.75,
+     "Juiz de Fora": 4.8,
+     "Gov. Valadares": null,
+     "Caratinga": 4.0,
+     "Barbacena": 9.5
+    },
+    "MACA": {
+     "Grande BH": 6.66,
+     "Uberlândia": 7.66,
+     "Juiz de Fora": 7.22,
+     "Gov. Valadares": 8.88,
+     "Caratinga": 7.22,
+     "Barbacena": 6.66
+    },
+    "MAMAO-FORMOSA": {
+     "Grande BH": 4.44,
+     "Uberlândia": 4.72,
+     "Juiz de Fora": 6.11,
+     "Gov. Valadares": 5.55,
+     "Caratinga": null,
+     "Barbacena": 3.63
+    },
+    "MAMAO-HAVAI": {
+     "Grande BH": 4.37,
+     "Uberlândia": 5.45,
+     "Juiz de Fora": 5.56,
+     "Gov. Valadares": 6.88,
+     "Caratinga": null,
+     "Barbacena": 6.25
+    },
+    "MANDIOCA": {
+     "Grande BH": 2.0,
+     "Uberlândia": 2.4,
+     "Juiz de Fora": 2.72,
+     "Gov. Valadares": 2.72,
+     "Caratinga": 2.72,
+     "Barbacena": 2.72
+    },
+    "MANDIOQUINHA": {
+     "Grande BH": 7.0,
+     "Uberlândia": 6.36,
+     "Juiz de Fora": 7.26,
+     "Gov. Valadares": null,
+     "Caratinga": 8.17,
+     "Barbacena": 6.81
+    },
+    "MANGA": {
+     "Grande BH": 2.77,
+     "Uberlândia": 3.61,
+     "Juiz de Fora": 3.63,
+     "Gov. Valadares": 4.72,
+     "Caratinga": 4.0,
+     "Barbacena": 3.18
+    },
+    "MARACUJA": {
+     "Grande BH": 8.33,
+     "Uberlândia": 6.15,
+     "Juiz de Fora": 7.99,
+     "Gov. Valadares": 11.25,
+     "Caratinga": 7.14,
+     "Barbacena": 9.28
+    },
+    "MELANCIA": {
+     "Grande BH": 2.5,
+     "Uberlândia": 2.8,
+     "Juiz de Fora": 3.0,
+     "Gov. Valadares": 2.9,
+     "Caratinga": 2.0,
+     "Barbacena": 2.7
+    },
+    "MELAO": {
+     "Grande BH": 4.23,
+     "Uberlândia": 5.0,
+     "Juiz de Fora": 5.38,
+     "Gov. Valadares": 7.31,
+     "Caratinga": 5.38,
+     "Barbacena": 5.38
+    },
+    "MILHO-VERDE": {
+     "Grande BH": 1.31,
+     "Uberlândia": 2.0,
+     "Juiz de Fora": 2.0,
+     "Gov. Valadares": 1.4,
+     "Caratinga": null,
+     "Barbacena": 2.4
+    },
+    "MORANGA": {
+     "Grande BH": 2.5,
+     "Uberlândia": 2.75,
+     "Juiz de Fora": 2.8,
+     "Gov. Valadares": 2.8,
+     "Caratinga": 2.8,
+     "Barbacena": 2.6
+    },
+    "MORANGO": {
+     "Grande BH": 16.66,
+     "Uberlândia": 31.25,
+     "Juiz de Fora": 12.5,
+     "Gov. Valadares": 18.75,
+     "Caratinga": 29.17,
+     "Barbacena": 10.0
+    },
+    "OVOS": {
+     "Grande BH": 140.0,
+     "Uberlândia": 180.0,
+     "Juiz de Fora": 150.0,
+     "Gov. Valadares": 170.0,
+     "Caratinga": 170.0,
+     "Barbacena": 155.0
+    },
+    "PEPINO": {
+     "Grande BH": 1.15,
+     "Uberlândia": 4.99,
+     "Juiz de Fora": 2.38,
+     "Gov. Valadares": 4.76,
+     "Caratinga": 2.38,
+     "Barbacena": 1.9
+    },
+    "PERA": {
+     "Grande BH": 12.5,
+     "Uberlândia": 7.15,
+     "Juiz de Fora": 8.5,
+     "Gov. Valadares": 10.0,
+     "Caratinga": 8.0,
+     "Barbacena": 7.75
+    },
+    "PIMENTAO": {
+     "Grande BH": 5.0,
+     "Uberlândia": 6.36,
+     "Juiz de Fora": 5.0,
+     "Gov. Valadares": 3.5,
+     "Caratinga": 4.0,
+     "Barbacena": 7.0
+    },
+    "QUIABO": {
+     "Grande BH": 2.5,
+     "Uberlândia": 3.57,
+     "Juiz de Fora": 5.0,
+     "Gov. Valadares": 6.43,
+     "Caratinga": 5.71,
+     "Barbacena": 5.71
+    },
+    "REPOLHO": {
+     "Grande BH": 2.0,
+     "Uberlândia": 1.33,
+     "Juiz de Fora": 2.0,
+     "Gov. Valadares": 2.6,
+     "Caratinga": 2.0,
+     "Barbacena": 1.6
+    },
+    "TANGERINA": {
+     "Grande BH": 6.0,
+     "Uberlândia": 6.11,
+     "Juiz de Fora": 7.77,
+     "Gov. Valadares": 8.05,
+     "Caratinga": null,
+     "Barbacena": 5.99
+    },
+    "TOMATE": {
+     "Grande BH": 10.0,
+     "Uberlândia": 12.71,
+     "Juiz de Fora": 9.08,
+     "Gov. Valadares": 11.35,
+     "Caratinga": 13.17,
+     "Barbacena": 9.08
+    },
+    "UVA": {
+     "Grande BH": 14.0,
+     "Uberlândia": 18.2,
+     "Juiz de Fora": 24.0,
+     "Gov. Valadares": 22.0,
+     "Caratinga": 120.0,
+     "Barbacena": 15.0
+    },
+    "VAGEM": {
+     "Grande BH": 5.38,
      "Uberlândia": 10.71,
      "Juiz de Fora": 6.15,
      "Gov. Valadares": 6.15,
