@@ -3,14 +3,14 @@
   "fonte": "IPH CeasaMinas-UFV — CeasaMinas e Departamento de Economia da UFV",
   "url": "https://www.ceasaminas.com.br/indiceufvgeral.asp",
   "base": "dezembro de 2024 = 100",
-  "gerado_em": "2026-12-02",
+  "gerado_em": "2026-12-08",
   "periodo_mensal": [
    "2025-06",
-   "2026-10"
+   "2026-11"
   ],
   "periodo_semanal": [
    "2025-07-16",
-   "2026-11-25"
+   "2026-12-02"
   ],
   "n_produtos": 58,
   "series_indice_rotulo": {
@@ -36,8 +36,7 @@
    "Ovos": "Ovos"
   },
   "avisos": [
-   "Numero-indice: ancora nao encontrada",
-   "Semanal: 42 dias entre 2026-09-30 e 2026-11-11"
+   "Semanal: 35 dias entre 2026-09-30 e 2026-11-04"
   ]
  },
  "indice_numero": [
@@ -81,37 +80,109 @@
    "mes": "2025-06",
    "rotulo": "jun/25",
    "valor": 87.09,
-   "origem": "figura3"
+   "origem": "cadeia"
   },
   {
    "mes": "2025-07",
    "rotulo": "jul/25",
    "valor": 80.49,
-   "origem": "figura3"
+   "origem": "cadeia"
   },
   {
    "mes": "2025-08",
    "rotulo": "ago/25",
    "valor": 78.22,
-   "origem": "figura3"
+   "origem": "cadeia"
   },
   {
    "mes": "2025-09",
    "rotulo": "set/25",
    "valor": 82.41,
-   "origem": "figura3"
+   "origem": "cadeia"
   },
   {
    "mes": "2025-10",
    "rotulo": "out/25",
    "valor": 81.74,
-   "origem": "figura3"
+   "origem": "cadeia"
   },
   {
    "mes": "2025-11",
    "rotulo": "nov/25",
    "valor": 75.87,
-   "origem": "figura3"
+   "origem": "cadeia"
+  },
+  {
+   "mes": "2025-12",
+   "rotulo": "dez/25",
+   "valor": 76.0,
+   "origem": "cadeia"
+  },
+  {
+   "mes": "2026-01",
+   "rotulo": "jan/26",
+   "valor": 80.79,
+   "origem": "cadeia"
+  },
+  {
+   "mes": "2026-02",
+   "rotulo": "fev/26",
+   "valor": 80.47,
+   "origem": "cadeia"
+  },
+  {
+   "mes": "2026-03",
+   "rotulo": "mar/26",
+   "valor": 83.26,
+   "origem": "cadeia"
+  },
+  {
+   "mes": "2026-04",
+   "rotulo": "abr/26",
+   "valor": 91.5,
+   "origem": "cadeia"
+  },
+  {
+   "mes": "2026-05",
+   "rotulo": "mai/26",
+   "valor": 90.09,
+   "origem": "cadeia"
+  },
+  {
+   "mes": "2026-06",
+   "rotulo": "jun/26",
+   "valor": 84.62,
+   "origem": "cadeia"
+  },
+  {
+   "mes": "2026-07",
+   "rotulo": "jul/26",
+   "valor": 76.45,
+   "origem": "cadeia"
+  },
+  {
+   "mes": "2026-08",
+   "rotulo": "ago/26",
+   "valor": 77.37,
+   "origem": "cadeia"
+  },
+  {
+   "mes": "2026-09",
+   "rotulo": "set/26",
+   "valor": 84.25,
+   "origem": "cadeia"
+  },
+  {
+   "mes": "2026-10",
+   "rotulo": "out/26",
+   "valor": 93.02,
+   "origem": "cadeia"
+  },
+  {
+   "mes": "2026-11",
+   "rotulo": "nov/26",
+   "valor": 99.74,
+   "origem": "cadeia"
   }
  ],
  "iph_mensal": [
@@ -335,6 +406,19 @@
    "Hortalicas_fruto": 43.43,
    "Hortalicas_raiz_bulbo_tuberculo_rizoma": 2.78,
    "Ovos": 6.27
+  },
+  {
+   "mes": "2026-11",
+   "rotulo": "nov/26",
+   "IPH": 7.23,
+   "Frutas": -0.45,
+   "Frutas_brasileiras": -1.09,
+   "Frutas_importadas": 11.33,
+   "Hortalicas": 14.92,
+   "Hortalicas_folha_flor_haste": 15.38,
+   "Hortalicas_fruto": -14.0,
+   "Hortalicas_raiz_bulbo_tuberculo_rizoma": 34.77,
+   "Ovos": -1.36
   }
  ],
  "iph_semanal": [
@@ -1235,86 +1319,114 @@
    "Ovos": 0.0
   },
   {
+   "fim": "2026-11-04",
+   "periodo": "29/10 a 04/11",
+   "origem": "boletim",
+   "IPH": 5.83,
+   "Frutas": -1.46,
+   "Frutas_brasileiras": -1.19,
+   "Frutas_importadas": -6.41,
+   "Hortalicas": 13.34,
+   "Hortalicas_folha_flor_haste": 17.49,
+   "Hortalicas_fruto": 9.3,
+   "Hortalicas_raiz_bulbo_tuberculo_rizoma": 15.71,
+   "Ovos": -1.36
+  },
+  {
    "fim": "2026-11-11",
    "periodo": "05/11 a 11/11",
-   "origem": "informe",
+   "origem": "boletim",
    "IPH": 3.81,
    "Frutas": 1.96,
-   "Hortalicas": 5.56,
-   "Ovos": 0.0,
    "Frutas_brasileiras": 1.93,
-   "Hortalicas_folha_flor_haste": -13.12,
    "Frutas_importadas": 2.57,
+   "Hortalicas": 5.56,
+   "Hortalicas_folha_flor_haste": -13.12,
    "Hortalicas_fruto": -12.7,
-   "Hortalicas_raiz_bulbo_tuberculo_rizoma": 19.74
+   "Hortalicas_raiz_bulbo_tuberculo_rizoma": 19.74,
+   "Ovos": 0.0
   },
   {
    "fim": "2026-11-18",
    "periodo": "12/11 a 18/11",
-   "origem": "informe",
+   "origem": "boletim",
    "IPH": 0.74,
    "Frutas": -0.21,
-   "Hortalicas": 1.58,
-   "Ovos": -0.46,
    "Frutas_brasileiras": -0.72,
-   "Hortalicas_folha_flor_haste": 12.51,
    "Frutas_importadas": 6.87,
+   "Hortalicas": 1.58,
+   "Hortalicas_folha_flor_haste": 12.51,
    "Hortalicas_fruto": 23.13,
-   "Hortalicas_raiz_bulbo_tuberculo_rizoma": -7.95
+   "Hortalicas_raiz_bulbo_tuberculo_rizoma": -7.95,
+   "Ovos": -0.46
   },
   {
    "fim": "2026-11-25",
    "periodo": "19/11 a 25/11",
-   "origem": "informe",
+   "origem": "boletim",
    "IPH": -4.58,
    "Frutas": -0.42,
-   "Hortalicas": -7.58,
-   "Ovos": 0.18,
    "Frutas_brasileiras": -0.63,
-   "Hortalicas_folha_flor_haste": 0.82,
    "Frutas_importadas": 5.12,
+   "Hortalicas": -7.58,
+   "Hortalicas_folha_flor_haste": 0.82,
    "Hortalicas_fruto": -27.5,
-   "Hortalicas_raiz_bulbo_tuberculo_rizoma": 6.39
+   "Hortalicas_raiz_bulbo_tuberculo_rizoma": 6.39,
+   "Ovos": 0.18
+  },
+  {
+   "fim": "2026-12-02",
+   "periodo": "26/11 a 02/12",
+   "origem": "informe",
+   "IPH": -1.08,
+   "Frutas": -3.19,
+   "Hortalicas": 0.48,
+   "Ovos": 0.27,
+   "Frutas_brasileiras": -3.37,
+   "Hortalicas_folha_flor_haste": 0.11,
+   "Frutas_importadas": 0.0,
+   "Hortalicas_fruto": 5.26,
+   "Hortalicas_raiz_bulbo_tuberculo_rizoma": -1.57
   }
  ],
  "decomposicao": {
-  "2026-10": {
+  "2026-11": {
    "subgrupos": [
     {
      "subgrupo": "Frutas - brasileiras",
-     "peso": 0.4482,
-     "variacao": 4.88,
-     "impacto_pp": 2.1872
+     "peso": 0.4257,
+     "variacao": -1.09,
+     "impacto_pp": -0.464
     },
     {
      "subgrupo": "Hortalicas - raiz, bulbo, tuberculo e rizoma",
-     "peso": 0.2874,
-     "variacao": 2.78,
-     "impacto_pp": 0.799
+     "peso": 0.2834,
+     "variacao": 34.77,
+     "impacto_pp": 9.8538
     },
     {
      "subgrupo": "Hortalicas - fruto",
-     "peso": 0.1628,
-     "variacao": 43.43,
-     "impacto_pp": 7.0704
+     "peso": 0.1949,
+     "variacao": -14.0,
+     "impacto_pp": -2.7286
     },
     {
      "subgrupo": "Ovos",
-     "peso": 0.0516,
-     "variacao": 6.27,
-     "impacto_pp": 0.3235
+     "peso": 0.0483,
+     "variacao": -1.36,
+     "impacto_pp": -0.0657
     },
     {
      "subgrupo": "Hortalicas - folha, flor e haste",
-     "peso": 0.0274,
-     "variacao": 0.57,
-     "impacto_pp": 0.0156
+     "peso": 0.0243,
+     "variacao": 15.38,
+     "impacto_pp": 0.3737
     },
     {
      "subgrupo": "Frutas - importadas",
-     "peso": 0.0225,
-     "variacao": 0.25,
-     "impacto_pp": 0.0056
+     "peso": 0.023,
+     "variacao": 11.33,
+     "impacto_pp": 0.2606
     }
    ]
   }
@@ -1324,7 +1436,7 @@
    "rotulo": "Abacate",
    "grupo": "Frutas",
    "subgrupo": "Frutas - brasileiras",
-   "peso_iph": 0.0063,
+   "peso_iph": 0.0068,
    "serie": [
     {
      "mes": "2025-06",
@@ -1444,6 +1556,13 @@
      "preco": 3.7,
      "preco_ini": 3.23,
      "variacao": 14.37
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 3.88,
+     "preco_ini": 3.7,
+     "variacao": 4.97
     }
    ]
   },
@@ -1451,7 +1570,7 @@
    "rotulo": "Abacaxi pérola",
    "grupo": "Frutas",
    "subgrupo": "Frutas - brasileiras",
-   "peso_iph": 0.0265,
+   "peso_iph": 0.0227,
    "serie": [
     {
      "mes": "2025-06",
@@ -1571,6 +1690,13 @@
      "preco": 3.33,
      "preco_ini": 3.24,
      "variacao": 2.86
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 3.61,
+     "preco_ini": 3.33,
+     "variacao": 8.33
     }
    ]
   },
@@ -1578,7 +1704,7 @@
    "rotulo": "Banana-maçã",
    "grupo": "Frutas",
    "subgrupo": "Frutas - brasileiras",
-   "peso_iph": 0.0025,
+   "peso_iph": 0.0022,
    "serie": [
     {
      "mes": "2025-06",
@@ -1698,6 +1824,13 @@
      "preco": 5.17,
      "preco_ini": 5.17,
      "variacao": 0.0
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 6.0,
+     "preco_ini": 5.17,
+     "variacao": 16.13
     }
    ]
   },
@@ -1705,7 +1838,7 @@
    "rotulo": "Banana-nanica",
    "grupo": "Frutas",
    "subgrupo": "Frutas - brasileiras",
-   "peso_iph": 0.019,
+   "peso_iph": 0.017,
    "serie": [
     {
      "mes": "2025-06",
@@ -1825,6 +1958,13 @@
      "preco": 2.25,
      "preco_ini": 2.25,
      "variacao": 0.0
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 2.5,
+     "preco_ini": 2.25,
+     "variacao": 11.11
     }
    ]
   },
@@ -1832,7 +1972,7 @@
    "rotulo": "Banana-prata",
    "grupo": "Frutas",
    "subgrupo": "Frutas - brasileiras",
-   "peso_iph": 0.0298,
+   "peso_iph": 0.0281,
    "serie": [
     {
      "mes": "2025-06",
@@ -1952,6 +2092,13 @@
      "preco": 3.25,
      "preco_ini": 3.25,
      "variacao": 0.0
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 4.75,
+     "preco_ini": 3.25,
+     "variacao": 46.15
     }
    ]
   },
@@ -1959,7 +2106,7 @@
    "rotulo": "Coco seco",
    "grupo": "Frutas",
    "subgrupo": "Frutas - brasileiras",
-   "peso_iph": 0.0028,
+   "peso_iph": 0.0023,
    "serie": [
     {
      "mes": "2025-06",
@@ -2079,6 +2226,13 @@
      "preco": 4.37,
      "preco_ini": 4.25,
      "variacao": 2.75
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 4.67,
+     "preco_ini": 4.37,
+     "variacao": 6.87
     }
    ]
   },
@@ -2086,7 +2240,7 @@
    "rotulo": "Coco verde",
    "grupo": "Frutas",
    "subgrupo": "Frutas - brasileiras",
-   "peso_iph": 0.0086,
+   "peso_iph": 0.0062,
    "serie": [
     {
      "mes": "2025-06",
@@ -2206,6 +2360,13 @@
      "preco": 2.0,
      "preco_ini": 2.16,
      "variacao": -7.22
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 1.84,
+     "preco_ini": 2.0,
+     "variacao": -7.78
     }
    ]
   },
@@ -2213,7 +2374,7 @@
    "rotulo": "Goiaba vermelha",
    "grupo": "Frutas",
    "subgrupo": "Frutas - brasileiras",
-   "peso_iph": 0.0066,
+   "peso_iph": 0.0064,
    "serie": [
     {
      "mes": "2025-06",
@@ -2333,6 +2494,13 @@
      "preco": 7.78,
      "preco_ini": 6.39,
      "variacao": 21.76
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 7.5,
+     "preco_ini": 7.78,
+     "variacao": -3.56
     }
    ]
   },
@@ -2340,7 +2508,7 @@
    "rotulo": "Laranja-pera",
    "grupo": "Frutas",
    "subgrupo": "Frutas - brasileiras",
-   "peso_iph": 0.0287,
+   "peso_iph": 0.0306,
    "serie": [
     {
      "mes": "2025-06",
@@ -2460,6 +2628,13 @@
      "preco": 2.25,
      "preco_ini": 2.0,
      "variacao": 12.5
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 2.22,
+     "preco_ini": 2.25,
+     "variacao": -1.48
     }
    ]
   },
@@ -2467,7 +2642,7 @@
    "rotulo": "Limão-tahiti",
    "grupo": "Frutas",
    "subgrupo": "Frutas - brasileiras",
-   "peso_iph": 0.0587,
+   "peso_iph": 0.065,
    "serie": [
     {
      "mes": "2025-06",
@@ -2587,6 +2762,13 @@
      "preco": 9.67,
      "preco_ini": 8.33,
      "variacao": 16.0
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 7.5,
+     "preco_ini": 9.67,
+     "variacao": -22.41
     }
    ]
   },
@@ -2594,7 +2776,7 @@
    "rotulo": "Maçã",
    "grupo": "Frutas",
    "subgrupo": "Frutas - brasileiras",
-   "peso_iph": 0.0693,
+   "peso_iph": 0.064,
    "serie": [
     {
      "mes": "2025-06",
@@ -2714,6 +2896,13 @@
      "preco": 6.66,
      "preco_ini": 6.9,
      "variacao": -3.48
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 6.44,
+     "preco_ini": 6.66,
+     "variacao": -3.29
     }
    ]
   },
@@ -2721,7 +2910,7 @@
    "rotulo": "Mamão formosa",
    "grupo": "Frutas",
    "subgrupo": "Frutas - brasileiras",
-   "peso_iph": 0.0163,
+   "peso_iph": 0.0197,
    "serie": [
     {
      "mes": "2025-06",
@@ -2841,6 +3030,13 @@
      "preco": 6.0,
      "preco_ini": 4.85,
      "variacao": 23.73
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 4.75,
+     "preco_ini": 6.0,
+     "variacao": -20.73
     }
    ]
   },
@@ -2848,7 +3044,7 @@
    "rotulo": "Mamão havai",
    "grupo": "Frutas",
    "subgrupo": "Frutas - brasileiras",
-   "peso_iph": 0.0144,
+   "peso_iph": 0.0238,
    "serie": [
     {
      "mes": "2025-06",
@@ -2968,6 +3164,13 @@
      "preco": 6.08,
      "preco_ini": 3.96,
      "variacao": 53.75
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 4.54,
+     "preco_ini": 6.08,
+     "variacao": -25.37
     }
    ]
   },
@@ -2975,7 +3178,7 @@
    "rotulo": "Manga",
    "grupo": "Frutas",
    "subgrupo": "Frutas - brasileiras",
-   "peso_iph": 0.0259,
+   "peso_iph": 0.0099,
    "serie": [
     {
      "mes": "2025-06",
@@ -3095,6 +3298,13 @@
      "preco": 3.05,
      "preco_ini": 3.16,
      "variacao": -3.5
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 3.0,
+     "preco_ini": 3.05,
+     "variacao": -1.66
     }
    ]
   },
@@ -3102,7 +3312,7 @@
    "rotulo": "Maracujá azedo",
    "grupo": "Frutas",
    "subgrupo": "Frutas - brasileiras",
-   "peso_iph": 0.0176,
+   "peso_iph": 0.0157,
    "serie": [
     {
      "mes": "2025-06",
@@ -3222,6 +3432,13 @@
      "preco": 8.33,
      "preco_ini": 6.39,
      "variacao": 30.43
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 8.87,
+     "preco_ini": 8.33,
+     "variacao": 6.52
     }
    ]
   },
@@ -3229,7 +3446,7 @@
    "rotulo": "Melancia",
    "grupo": "Frutas",
    "subgrupo": "Frutas - brasileiras",
-   "peso_iph": 0.0231,
+   "peso_iph": 0.0166,
    "serie": [
     {
      "mes": "2025-06",
@@ -3349,6 +3566,13 @@
      "preco": 1.83,
      "preco_ini": 2.03,
      "variacao": -9.84
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 2.8,
+     "preco_ini": 1.83,
+     "variacao": 52.73
     }
    ]
   },
@@ -3356,7 +3580,7 @@
    "rotulo": "Melão amarelo",
    "grupo": "Frutas",
    "subgrupo": "Frutas - brasileiras",
-   "peso_iph": 0.0184,
+   "peso_iph": 0.0131,
    "serie": [
     {
      "mes": "2025-06",
@@ -3476,6 +3700,13 @@
      "preco": 4.87,
      "preco_ini": 5.51,
      "variacao": -11.68
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 4.1,
+     "preco_ini": 4.87,
+     "variacao": -15.75
     }
    ]
   },
@@ -3483,7 +3714,7 @@
    "rotulo": "Morango",
    "grupo": "Frutas",
    "subgrupo": "Frutas - brasileiras",
-   "peso_iph": 0.0244,
+   "peso_iph": 0.0269,
    "serie": [
     {
      "mes": "2025-06",
@@ -3603,6 +3834,13 @@
      "preco": 30.55,
      "preco_ini": 30.0,
      "variacao": 1.86
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 18.89,
+     "preco_ini": 30.55,
+     "variacao": -38.18
     }
    ]
   },
@@ -3610,7 +3848,7 @@
    "rotulo": "Pêssego",
    "grupo": "Frutas",
    "subgrupo": "Frutas - brasileiras",
-   "peso_iph": 0.0042,
+   "peso_iph": 0.0114,
    "serie": [
     {
      "mes": "2025-06",
@@ -3730,6 +3968,13 @@
      "preco": 11.11,
      "preco_ini": 13.89,
      "variacao": -20.0
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 8.89,
+     "preco_ini": 11.11,
+     "variacao": -20.01
     }
    ]
   },
@@ -3737,7 +3982,7 @@
    "rotulo": "Tangerina ponkan",
    "grupo": "Frutas",
    "subgrupo": "Frutas - brasileiras",
-   "peso_iph": 0.0039,
+   "peso_iph": 0.0022,
    "serie": [
     {
      "mes": "2025-06",
@@ -3857,6 +4102,13 @@
      "preco": 6.66,
      "preco_ini": 4.99,
      "variacao": 33.38
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 6.85,
+     "preco_ini": 6.66,
+     "variacao": 2.8
     }
    ]
   },
@@ -3864,7 +4116,7 @@
    "rotulo": "Uva niágara",
    "grupo": "Frutas",
    "subgrupo": "Frutas - brasileiras",
-   "peso_iph": 0.0041,
+   "peso_iph": 0.0048,
    "serie": [
     {
      "mes": "2025-06",
@@ -3984,6 +4236,13 @@
      "preco": 10.0,
      "preco_ini": 9.67,
      "variacao": 3.45
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 14.33,
+     "preco_ini": 10.0,
+     "variacao": 43.33
     }
    ]
   },
@@ -3991,7 +4250,7 @@
    "rotulo": "Uva vitória",
    "grupo": "Frutas",
    "subgrupo": "Frutas - brasileiras",
-   "peso_iph": 0.0371,
+   "peso_iph": 0.0303,
    "serie": [
     {
      "mes": "2025-06",
@@ -4111,6 +4370,13 @@
      "preco": 11.33,
      "preco_ini": 12.67,
      "variacao": -10.53
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 14.53,
+     "preco_ini": 11.33,
+     "variacao": 28.24
     }
    ]
   },
@@ -4118,7 +4384,7 @@
    "rotulo": "Maçã importada (Red Delicious)",
    "grupo": "Frutas",
    "subgrupo": "Frutas - importadas",
-   "peso_iph": 0.0037,
+   "peso_iph": 0.005,
    "serie": [
     {
      "mes": "2025-06",
@@ -4238,6 +4504,13 @@
      "preco": 10.67,
      "preco_ini": 11.33,
      "variacao": -5.88
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 10.75,
+     "preco_ini": 10.67,
+     "variacao": 0.78
     }
    ]
   },
@@ -4245,7 +4518,7 @@
    "rotulo": "Pera importada (Williams)",
    "grupo": "Frutas",
    "subgrupo": "Frutas - importadas",
-   "peso_iph": 0.0188,
+   "peso_iph": 0.018,
    "serie": [
     {
      "mes": "2025-06",
@@ -4365,6 +4638,13 @@
      "preco": 11.67,
      "preco_ini": 11.5,
      "variacao": 1.45
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 13.33,
+     "preco_ini": 11.67,
+     "variacao": 14.29
     }
    ]
   },
@@ -4372,7 +4652,7 @@
    "rotulo": "Alface lisa",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - folha, flor e haste",
-   "peso_iph": 0.0018,
+   "peso_iph": 0.0017,
    "serie": [
     {
      "mes": "2025-06",
@@ -4492,6 +4772,13 @@
      "preco": 12.67,
      "preco_ini": 12.0,
      "variacao": 5.56
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 14.93,
+     "preco_ini": 12.67,
+     "variacao": 17.89
     }
    ]
   },
@@ -4499,7 +4786,7 @@
    "rotulo": "Alho-poró",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - folha, flor e haste",
-   "peso_iph": 0.0009,
+   "peso_iph": 0.0006,
    "serie": [
     {
      "mes": "2025-06",
@@ -4619,6 +4906,13 @@
      "preco": 7.58,
      "preco_ini": 7.58,
      "variacao": 0.0
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 9.09,
+     "preco_ini": 7.58,
+     "variacao": 20.0
     }
    ]
   },
@@ -4626,7 +4920,7 @@
    "rotulo": "Brócolis ninja",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - folha, flor e haste",
-   "peso_iph": 0.0115,
+   "peso_iph": 0.0093,
    "serie": [
     {
      "mes": "2025-06",
@@ -4746,6 +5040,13 @@
      "preco": 11.1,
      "preco_ini": 11.1,
      "variacao": 0.0
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 7.78,
+     "preco_ini": 11.1,
+     "variacao": -29.95
     }
    ]
   },
@@ -4753,7 +5054,7 @@
    "rotulo": "Couve",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - folha, flor e haste",
-   "peso_iph": 0.001,
+   "peso_iph": 0.0009,
    "serie": [
     {
      "mes": "2025-06",
@@ -4873,6 +5174,13 @@
      "preco": 12.75,
      "preco_ini": 12.35,
      "variacao": 3.17
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 18.63,
+     "preco_ini": 12.75,
+     "variacao": 46.15
     }
    ]
   },
@@ -4880,7 +5188,7 @@
    "rotulo": "Couve-flor",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - folha, flor e haste",
-   "peso_iph": 0.0059,
+   "peso_iph": 0.005,
    "serie": [
     {
      "mes": "2025-06",
@@ -5000,6 +5308,13 @@
      "preco": 3.52,
      "preco_ini": 3.89,
      "variacao": -9.52
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 3.89,
+     "preco_ini": 3.52,
+     "variacao": 10.53
     }
    ]
   },
@@ -5007,7 +5322,7 @@
    "rotulo": "Repolho híbrido",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - folha, flor e haste",
-   "peso_iph": 0.0054,
+   "peso_iph": 0.0059,
    "serie": [
     {
      "mes": "2025-06",
@@ -5127,6 +5442,13 @@
      "preco": 1.33,
      "preco_ini": 1.2,
      "variacao": 11.11
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 2.25,
+     "preco_ini": 1.33,
+     "variacao": 68.75
     }
    ]
   },
@@ -5254,6 +5576,13 @@
      "preco": 1.33,
      "preco_ini": 1.37,
      "variacao": -2.44
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 3.0,
+     "preco_ini": 1.33,
+     "variacao": 125.0
     }
    ]
   },
@@ -5261,7 +5590,7 @@
    "rotulo": "Abobrinha italiana",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - fruto",
-   "peso_iph": 0.0046,
+   "peso_iph": 0.0061,
    "serie": [
     {
      "mes": "2025-06",
@@ -5381,6 +5710,13 @@
      "preco": 2.5,
      "preco_ini": 1.94,
      "variacao": 28.69
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 2.5,
+     "preco_ini": 2.5,
+     "variacao": 0.0
     }
    ]
   },
@@ -5388,7 +5724,7 @@
    "rotulo": "Abobrinha menina",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - fruto",
-   "peso_iph": 0.0014,
+   "peso_iph": 0.002,
    "serie": [
     {
      "mes": "2025-06",
@@ -5508,6 +5844,13 @@
      "preco": 4.16,
      "preco_ini": 2.5,
      "variacao": 66.62
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 4.44,
+     "preco_ini": 4.16,
+     "variacao": 6.73
     }
    ]
   },
@@ -5515,7 +5858,7 @@
    "rotulo": "Berinjela",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - fruto",
-   "peso_iph": 0.0025,
+   "peso_iph": 0.0016,
    "serie": [
     {
      "mes": "2025-06",
@@ -5635,6 +5978,13 @@
      "preco": 2.22,
      "preco_ini": 3.75,
      "variacao": -40.75
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 2.3,
+     "preco_ini": 2.22,
+     "variacao": 3.75
     }
    ]
   },
@@ -5642,7 +5992,7 @@
    "rotulo": "Chuchu",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - fruto",
-   "peso_iph": 0.0149,
+   "peso_iph": 0.0072,
    "serie": [
     {
      "mes": "2025-06",
@@ -5762,6 +6112,13 @@
      "preco": 1.75,
      "preco_ini": 3.42,
      "variacao": -48.88
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 0.64,
+     "preco_ini": 1.75,
+     "variacao": -63.17
     }
    ]
   },
@@ -5889,6 +6246,13 @@
      "preco": 3.66,
      "preco_ini": 3.66,
      "variacao": 0.0
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 3.66,
+     "preco_ini": 3.66,
+     "variacao": 0.0
     }
    ]
   },
@@ -5896,7 +6260,7 @@
    "rotulo": "Milho verde",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - fruto",
-   "peso_iph": 0.0025,
+   "peso_iph": 0.0034,
    "serie": [
     {
      "mes": "2025-06",
@@ -6016,6 +6380,13 @@
      "preco": 1.84,
      "preco_ini": 1.57,
      "variacao": 16.74
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 1.84,
+     "preco_ini": 1.84,
+     "variacao": 0.0
     }
    ]
   },
@@ -6023,7 +6394,7 @@
    "rotulo": "Moranga híbrida",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - fruto",
-   "peso_iph": 0.0108,
+   "peso_iph": 0.0172,
    "serie": [
     {
      "mes": "2025-06",
@@ -6143,6 +6514,13 @@
      "preco": 3.0,
      "preco_ini": 1.63,
      "variacao": 83.67
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 3.0,
+     "preco_ini": 3.0,
+     "variacao": 0.0
     }
    ]
   },
@@ -6150,7 +6528,7 @@
    "rotulo": "Pepino aodai",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - fruto",
-   "peso_iph": 0.0024,
+   "peso_iph": 0.0034,
    "serie": [
     {
      "mes": "2025-06",
@@ -6270,6 +6648,13 @@
      "preco": 1.57,
      "preco_ini": 1.14,
      "variacao": 38.42
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 1.31,
+     "preco_ini": 1.57,
+     "variacao": -16.74
     }
    ]
   },
@@ -6277,7 +6662,7 @@
    "rotulo": "Pimentão verde",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - fruto",
-   "peso_iph": 0.0093,
+   "peso_iph": 0.012,
    "serie": [
     {
      "mes": "2025-06",
@@ -6397,6 +6782,13 @@
      "preco": 5.0,
      "preco_ini": 3.88,
      "variacao": 28.67
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 4.81,
+     "preco_ini": 5.0,
+     "variacao": -3.74
     }
    ]
   },
@@ -6404,7 +6796,7 @@
    "rotulo": "Quiabo",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - fruto",
-   "peso_iph": 0.0098,
+   "peso_iph": 0.0099,
    "serie": [
     {
      "mes": "2025-06",
@@ -6524,6 +6916,13 @@
      "preco": 5.41,
      "preco_ini": 5.0,
      "variacao": 8.34
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 2.08,
+     "preco_ini": 5.41,
+     "variacao": -61.58
     }
    ]
   },
@@ -6531,7 +6930,7 @@
    "rotulo": "Tomate cereja",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - fruto",
-   "peso_iph": 0.0049,
+   "peso_iph": 0.0032,
    "serie": [
     {
      "mes": "2025-06",
@@ -6651,6 +7050,13 @@
      "preco": 10.84,
      "preco_ini": 10.97,
      "variacao": -1.22
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 12.74,
+     "preco_ini": 10.84,
+     "variacao": 17.53
     }
    ]
   },
@@ -6658,7 +7064,7 @@
    "rotulo": "Tomate italiano",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - fruto",
-   "peso_iph": 0.0657,
+   "peso_iph": 0.0861,
    "serie": [
     {
      "mes": "2025-06",
@@ -6778,6 +7184,13 @@
      "preco": 11.5,
      "preco_ini": 7.0,
      "variacao": 64.29
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 10.33,
+     "preco_ini": 11.5,
+     "variacao": -10.14
     }
    ]
   },
@@ -6785,7 +7198,7 @@
    "rotulo": "Tomate longa vida",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - fruto",
-   "peso_iph": 0.0262,
+   "peso_iph": 0.0334,
    "serie": [
     {
      "mes": "2025-06",
@@ -6905,6 +7318,13 @@
      "preco": 12.0,
      "preco_ini": 7.0,
      "variacao": 71.43
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 10.33,
+     "preco_ini": 12.0,
+     "variacao": -13.89
     }
    ]
   },
@@ -6912,7 +7332,7 @@
    "rotulo": "Vagem-macarrão",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - fruto",
-   "peso_iph": 0.0026,
+   "peso_iph": 0.0042,
    "serie": [
     {
      "mes": "2025-06",
@@ -7032,6 +7452,13 @@
      "preco": 14.35,
      "preco_ini": 8.2,
      "variacao": 74.97
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 4.1,
+     "preco_ini": 14.35,
+     "variacao": -71.46
     }
    ]
   },
@@ -7039,7 +7466,7 @@
    "rotulo": "Alho brasileiro",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - raiz, bulbo, tuberculo e rizoma",
-   "peso_iph": 0.0682,
+   "peso_iph": 0.0658,
    "serie": [
     {
      "mes": "2025-06",
@@ -7159,6 +7586,13 @@
      "preco": 16.67,
      "preco_ini": 17.0,
      "variacao": -1.96
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 17.67,
+     "preco_ini": 16.67,
+     "variacao": 6.0
     }
    ]
   },
@@ -7166,7 +7600,7 @@
    "rotulo": "Alho importado",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - raiz, bulbo, tuberculo e rizoma",
-   "peso_iph": 0.0026,
+   "peso_iph": 0.0043,
    "serie": [
     {
      "mes": "2025-06",
@@ -7286,6 +7720,13 @@
      "preco": 17.33,
      "preco_ini": 18.17,
      "variacao": -4.59
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 17.0,
+     "preco_ini": 17.33,
+     "variacao": -1.92
     }
    ]
   },
@@ -7293,7 +7734,7 @@
    "rotulo": "Batata-doce",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - raiz, bulbo, tuberculo e rizoma",
-   "peso_iph": 0.0163,
+   "peso_iph": 0.0161,
    "serie": [
     {
      "mes": "2025-06",
@@ -7413,6 +7854,13 @@
      "preco": 3.67,
      "preco_ini": 3.58,
      "variacao": 2.33
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 3.5,
+     "preco_ini": 3.67,
+     "variacao": -4.55
     }
    ]
   },
@@ -7420,7 +7868,7 @@
    "rotulo": "Batata lisa",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - raiz, bulbo, tuberculo e rizoma",
-   "peso_iph": 0.0903,
+   "peso_iph": 0.0722,
    "serie": [
     {
      "mes": "2025-06",
@@ -7540,6 +7988,13 @@
      "preco": 2.8,
      "preco_ini": 3.2,
      "variacao": -12.5
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 4.93,
+     "preco_ini": 2.8,
+     "variacao": 76.19
     }
    ]
   },
@@ -7547,7 +8002,7 @@
    "rotulo": "Beterraba (sem folhas)",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - raiz, bulbo, tuberculo e rizoma",
-   "peso_iph": 0.0082,
+   "peso_iph": 0.0086,
    "serie": [
     {
      "mes": "2025-06",
@@ -7667,6 +8122,13 @@
      "preco": 2.89,
      "preco_ini": 2.36,
      "variacao": 22.28
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 5.43,
+     "preco_ini": 2.89,
+     "variacao": 88.0
     }
    ]
   },
@@ -7674,7 +8136,7 @@
    "rotulo": "Cebola amarela",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - raiz, bulbo, tuberculo e rizoma",
-   "peso_iph": 0.0603,
+   "peso_iph": 0.0711,
    "serie": [
     {
      "mes": "2025-06",
@@ -7794,6 +8256,13 @@
      "preco": 5.96,
      "preco_ini": 4.75,
      "variacao": 25.44
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 8.0,
+     "preco_ini": 5.96,
+     "variacao": 34.27
     }
    ]
   },
@@ -7801,7 +8270,7 @@
    "rotulo": "Cebola importada",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - raiz, bulbo, tuberculo e rizoma",
-   "peso_iph": 0.0,
+   "peso_iph": 0.0003,
    "serie": [
     {
      "mes": "2025-06",
@@ -7921,6 +8390,13 @@
      "preco": 4.0,
      "preco_ini": 4.0,
      "variacao": 0.0
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 7.67,
+     "preco_ini": 4.0,
+     "variacao": 91.67
     }
    ]
   },
@@ -7928,7 +8404,7 @@
    "rotulo": "Cenoura",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - raiz, bulbo, tuberculo e rizoma",
-   "peso_iph": 0.0212,
+   "peso_iph": 0.0169,
    "serie": [
     {
      "mes": "2025-06",
@@ -8048,6 +8524,13 @@
      "preco": 2.25,
      "preco_ini": 2.75,
      "variacao": -18.18
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 2.25,
+     "preco_ini": 2.25,
+     "variacao": 0.0
     }
    ]
   },
@@ -8055,7 +8538,7 @@
    "rotulo": "Inhame-dedo",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - raiz, bulbo, tuberculo e rizoma",
-   "peso_iph": 0.0094,
+   "peso_iph": 0.0161,
    "serie": [
     {
      "mes": "2025-06",
@@ -8175,6 +8658,13 @@
      "preco": 4.65,
      "preco_ini": 2.89,
      "variacao": 60.78
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 7.01,
+     "preco_ini": 4.65,
+     "variacao": 50.93
     }
    ]
   },
@@ -8182,7 +8672,7 @@
    "rotulo": "Mandioca",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - raiz, bulbo, tuberculo e rizoma",
-   "peso_iph": 0.0071,
+   "peso_iph": 0.0073,
    "serie": [
     {
      "mes": "2025-06",
@@ -8302,6 +8792,13 @@
      "preco": 2.2,
      "preco_ini": 2.2,
      "variacao": 0.19
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 2.2,
+     "preco_ini": 2.2,
+     "variacao": 0.0
     }
    ]
   },
@@ -8309,7 +8806,7 @@
    "rotulo": "Mandioquinha",
    "grupo": "Hortalicas",
    "subgrupo": "Hortalicas - raiz, bulbo, tuberculo e rizoma",
-   "peso_iph": 0.0038,
+   "peso_iph": 0.0047,
    "serie": [
     {
      "mes": "2025-06",
@@ -8429,6 +8926,13 @@
      "preco": 7.17,
      "preco_ini": 5.33,
      "variacao": 34.38
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 7.17,
+     "preco_ini": 7.17,
+     "variacao": 0.0
     }
    ]
   },
@@ -8436,7 +8940,7 @@
    "rotulo": "Ovos de codorna",
    "grupo": "Ovos",
    "subgrupo": "Ovos",
-   "peso_iph": 0.0006,
+   "peso_iph": 0.0007,
    "serie": [
     {
      "mes": "2025-06",
@@ -8556,6 +9060,13 @@
      "preco": 18.57,
      "preco_ini": 18.57,
      "variacao": 0.0
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 18.57,
+     "preco_ini": 18.57,
+     "variacao": 0.0
     }
    ]
   },
@@ -8563,7 +9074,7 @@
    "rotulo": "Ovos de granja",
    "grupo": "Ovos",
    "subgrupo": "Ovos",
-   "peso_iph": 0.051,
+   "peso_iph": 0.0476,
    "serie": [
     {
      "mes": "2025-06",
@@ -8683,6 +9194,13 @@
      "preco": 6.92,
      "preco_ini": 6.51,
      "variacao": 6.34
+    },
+    {
+     "mes": "2026-11",
+     "rotulo": "nov/26",
+     "preco": 6.83,
+     "preco_ini": 6.92,
+     "variacao": -1.38
     }
    ],
    "nota": "A partir de outubro/2025 o peso padrao da caixa de 30 duzias passou de 25 kg para 21 kg (decisao tecnica da CeasaMinas). O salto de preco por kg em out/2025 reflete essa mudanca de padrao, nao o mercado."
